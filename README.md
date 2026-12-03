@@ -174,6 +174,7 @@
 - [RL Course by Sergey Levine](https://www.youtube.com/playlist?list=PL_iWQOsE6TfURIIhCrlt-wj9ByIVpbfGc)
 - [Berkeley’s Deep RL Bootcamp](https://sites.google.com/view/deep-rl-bootcamp/lectures)
 - [Berkeley’s Deep RL Course](https://rail.eecs.berkeley.edu/deeprlcourse/)
+- [Awesome Embodied AI (Robot Learning Resources)](https://github.com/fendouai/awesome-embodied-ai)
 - [Dive in to Deep Learning](https://d2l.ai/)
 - [AI for Beginners](https://microsoft.github.io/AI-For-Beginners/)
 - [Generative AI for Beginners](https://microsoft.github.io/generative-ai-for-beginners/)
